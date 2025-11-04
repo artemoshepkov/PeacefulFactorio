@@ -1,0 +1,5 @@
+.text {
+    -unity-font-definition: url("project://database/Assets/Content/2D/UI/Font/Kenney%20Future.ttf?fileID=12800000&guid=64b8413c27afe8e48bd67915783e7b96&type=3#Kenney Future");
+    -unity-text-align: upper-center;
+    font-size: 54px;
+}
